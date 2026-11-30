@@ -58,6 +58,9 @@ const publications = [
     },
     "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
     "authors": "Xueyuan Yang, Yuxi Wang, Ruizhe Chen, Zhenliang Zhang, Yujia Peng",
+    "teaser": {
+      "src": "assets/teasers/embodiedmonitor-2611.37053.webp"
+    },
     "summary": {
       "zh": "评测具身智能体在任务执行前、中、后的自我评估能力，衡量判断准确性与置信度校准。",
       "en": "A benchmark for the accuracy and confidence calibration of embodied agents’ self-assessments before, during, and after task execution."
