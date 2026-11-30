@@ -49,6 +49,34 @@ const translations = {
 
 const publications = [
   {
+    "id": "embodied-monitor",
+    "venue": "arXiv 2611.37053",
+    "year": "2026",
+    "status": {
+      "zh": "预印本",
+      "en": "Preprint"
+    },
+    "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+    "authors": "Xueyuan Yang, Yuxi Wang, Ruizhe Chen, Zhenliang Zhang, Yujia Peng",
+    "summary": {
+      "zh": "评测具身智能体在任务执行前、中、后的自我评估能力，衡量判断准确性与置信度校准。",
+      "en": "A benchmark for the accuracy and confidence calibration of embodied agents’ self-assessments before, during, and after task execution."
+    },
+    "abstract": {
+      "zh": "EmbodiedMonitor 基于 TongSIM 构建，涵盖 39 个高保真室内场景、152 类物体和 41,321 个任务实例。基准引入动作失败与环境状态扰动，并沿同一条执行轨迹，将智能体对当前进度、动作引起的变化、最终结果及事后表现的判断与环境真值对齐。对 8 个多模态模型的闭环评测发现，高估进度、过度自信、误报进展和漏判进度倒退仍较普遍。",
+      "en": "Built on TongSIM, EmbodiedMonitor covers 39 high-fidelity indoor scenes, 152 object categories, and 41,321 task instances. It introduces action failures and changes to the environment, then checks agents’ judgments of progress, action effects, expected outcomes, and completed tasks against simulator ground truth from the same run. In closed-loop tests of eight multimodal models, agents often overestimated progress, expressed too much confidence, reported progress that had not occurred, and missed setbacks."
+    },
+    "links": [
+      {
+        "label": {
+          "zh": "论文",
+          "en": "Paper"
+        },
+        "url": "https://arxiv.org/abs/2611.37053"
+      }
+    ]
+  },
+  {
     "venue": "AAAI 2024",
     "year": "2024",
     "status": {
