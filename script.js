@@ -1,49 +1,57 @@
 const translations = {
   "zh": {
     "pageTitle": "杨雪元 Xueyuan Yang | 个人研究主页",
-    "pageDescription": "杨雪元（Xueyuan Yang）的研究主页，围绕人体运动捕捉与三维重建、具身机器人、人机交互，展示运动重建、具身智能与交互式图像分割等合作研究。",
+    "pageDescription": "杨雪元的研究与产业经历，涵盖具身智能评测、稀疏传感器人体运动重建与人机交互。",
     "skipLink": "跳至论文",
     "navPublications": "论文",
-    "heroEyebrow": "个人研究主页",
+    "navExperience": "经历",
+    "heroEyebrow": "具身智能 · 人体运动重建",
     "heroNameCn": "杨雪元",
     "heroNameEn": "Xueyuan Yang",
-    "researchTitle": "研究方向",
-    "interest3D": "人体运动捕捉与三维重建",
-    "interestRobotics": "具身机器人",
-    "interestHCI": "人机交互",
-    "researchBody": "我关注人体运动捕捉与三维重建，并进一步探索运动感知与表示如何支持具身机器人的行动，以及人与智能系统的自然协作。",
-    "researchRelated": "相关方向：多模态感知、社会智能与 agent 框架。",
-    "portraitAlt": "杨雪元的照片",
-    "pubTag": "Selected Publications",
-    "pubTitle": "论文与研究",
-    "pubIntro": "以下按代表性列出研究工作。作者顺序与原论文一致，加粗标出本人；预印本与正式发表分别标注。",
+    "researchBody": "我研究具身智能体如何察觉动作失败、判断任务进展，也用可穿戴传感器和动作文本重建人体姿态。",
+    "contact": "邮件联系",
+    "plateTitle": "站姿与坐姿为何难以区分？",
+    "plateSource": "AAAI 2024 · 图 1",
+    "plateAlt": "站姿和坐姿示意图。两种姿态下，穿戴式惯性传感器可产生相近的读数。",
+    "pubTitle": "代表论文",
+    "authorNote": "作者名单中加粗的是我的名字。",
     "abstractLabel": "阅读摘要",
     "allAuthors": "完整作者名单",
-    "figureAlt": "论文研究示意图：",
-    "footerSuffix": "Xueyuan Yang · 基于 GitHub Pages 部署"
+    "figureAlt": "论文配图：",
+    "experienceTitle": "产业经历",
+    "tencent": "腾讯地图",
+    "tencentRole": "机器学习实习生 · 腾讯云与智慧产业事业群",
+    "tencentWork": "用时空特征识别地图上已过期的兴趣点，将过期数据识别准确率从 40% 提升至 68%。",
+    "panasonic": "松下电器（中国）",
+    "panasonicRole": "技术助理",
+    "panasonicWork": "用视觉模型分析儿童学习时的专注度，模型在百分制评分上的平均绝对误差为 4.9 分。"
   },
   "en": {
     "pageTitle": "Xueyuan Yang | Research Portfolio",
-    "pageDescription": "Xueyuan Yang’s research portfolio, covering human motion capture and 3D reconstruction, embodied robotics, and human–computer interaction, with work on motion reconstruction, embodied AI, and interactive image segmentation.",
+    "pageDescription": "Research and industry experience of Xueyuan Yang, spanning embodied AI evaluation, human motion reconstruction, and human–computer interaction.",
     "skipLink": "Skip to publications",
     "navPublications": "Publications",
-    "heroEyebrow": "Research portfolio",
+    "navExperience": "Experience",
+    "heroEyebrow": "Embodied AI · Human motion reconstruction",
     "heroNameCn": "Xueyuan Yang",
     "heroNameEn": "杨雪元",
-    "researchTitle": "Research areas",
-    "interest3D": "Human motion capture & 3D reconstruction",
-    "interestRobotics": "Embodied robotics",
-    "interestHCI": "Human–computer interaction",
-    "researchBody": "I focus on human motion capture and 3D reconstruction, and explore how motion perception and representation can support embodied robots’ actions and natural collaboration between people and intelligent systems.",
-    "researchRelated": "Related areas: multimodal perception, social intelligence, and agent frameworks.",
-    "portraitAlt": "Portrait of Xueyuan Yang",
-    "pubTag": "Selected Publications",
-    "pubTitle": "Publications & research",
-    "pubIntro": "Selected research, ordered by relevance. Author order follows the original papers, with my name in bold. Preprints and published work are labeled separately.",
+    "researchBody": "I study how embodied agents detect failed actions and judge their own progress. I also reconstruct human motion from wearable sensors and action descriptions.",
+    "contact": "Email me",
+    "plateTitle": "Can sensors tell sitting from standing?",
+    "plateSource": "AAAI 2024 · Fig. 1",
+    "plateAlt": "Standing and seated figures with wearable sensors producing similar readings in both poses.",
+    "pubTitle": "Selected publications",
+    "authorNote": "My name appears in bold.",
     "abstractLabel": "Read abstract",
     "allAuthors": "Full author list",
-    "figureAlt": "Research illustration for ",
-    "footerSuffix": "Xueyuan Yang · Hosted on GitHub Pages"
+    "figureAlt": "Figure from ",
+    "experienceTitle": "Industry experience",
+    "tencent": "Tencent Maps",
+    "tencentRole": "Machine learning intern · Tencent CSIG",
+    "tencentWork": "Built a model using spatial and temporal features to detect outdated places on maps, raising detection accuracy from 40% to 68%.",
+    "panasonic": "Panasonic China",
+    "panasonicRole": "Technical assistant",
+    "panasonicWork": "Modeled children's attention during learning from visual cues. The model's mean absolute error was 4.9 points on a 100-point scale."
   }
 };
 
@@ -281,20 +289,6 @@ const publications = [
 
 const langButtons = Array.from(document.querySelectorAll(".lang-btn"));
 const publicationList = document.getElementById("publication-list");
-const motionAllowed = typeof IntersectionObserver !== "undefined" &&
-  !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const revealObserver = motionAllowed ? new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("is-visible");
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.08 }) : null;
-
-function observeReveal(element) {
-  if (revealObserver) revealObserver.observe(element);
-}
 
 function authorNames(names) {
   const fragment = document.createDocumentFragment();
@@ -310,13 +304,12 @@ function authorNames(names) {
   return fragment;
 }
 
-function createPaperCard(paper, lang, index, openDetails) {
+function createPaperCard(paper, lang, openDetails) {
   const dict = translations[lang];
   const card = document.createElement("article");
-  card.className = "paper reveal";
+  card.className = "paper";
   card.id = paper.id;
   card.setAttribute("aria-labelledby", `${paper.id}-title`);
-  card.style.setProperty("--delay", `${Math.min(index * 0.04, 0.12)}s`);
 
   if (paper.teaser?.src) {
     const figure = document.createElement("a");
@@ -434,11 +427,9 @@ function createPaperCard(paper, lang, index, openDetails) {
 
 function renderPublications(lang) {
   const openDetails = new Set(Array.from(publicationList.querySelectorAll("details[open]"), (el) => el.id));
-  if (revealObserver) publicationList.querySelectorAll(".reveal").forEach((el) => revealObserver.unobserve(el));
   const fragment = document.createDocumentFragment();
-  publications.forEach((paper, index) => fragment.append(createPaperCard(paper, lang, index, openDetails)));
+  publications.forEach((paper) => fragment.append(createPaperCard(paper, lang, openDetails)));
   publicationList.replaceChildren(fragment);
-  publicationList.querySelectorAll(".reveal").forEach(observeReveal);
 }
 
 function setLanguage(lang) {
@@ -451,7 +442,7 @@ function setLanguage(lang) {
     const text = dict[node.dataset.i18n];
     if (text) node.textContent = text;
   });
-  document.querySelector(".hero-portrait img").alt = dict.portraitAlt;
+  document.querySelector(".hero-plate img").alt = dict.plateAlt;
   langButtons.forEach((button) => {
     const active = button.dataset.lang === safeLang;
     button.classList.toggle("is-active", active);
@@ -471,9 +462,3 @@ const savedLanguage = (() => {
 })();
 setLanguage(savedLanguage || "zh");
 document.getElementById("year").textContent = new Date().getFullYear();
-
-// Progressive enhancement: static content stays visible without motion support.
-if (revealObserver) {
-  document.documentElement.classList.add("motion-ready");
-  document.querySelectorAll(".reveal").forEach(observeReveal);
-}
