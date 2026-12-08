@@ -70,6 +70,7 @@ Publication metadata and links refer to the following primary sources:
 
 | Work | Source |
 | --- | --- |
+| Kinematics-enhanced global human motion capture | [arXiv:2612.08160](https://arxiv.org/abs/2612.08160) |
 | 3D human motion reconstruction | [AAAI 2024](https://ojs.aaai.org/index.php/AAAI/article/view/28888) · [arXiv](https://arxiv.org/abs/2401.05412) |
 | S³IT | [arXiv:2512.19992](https://arxiv.org/abs/2512.19992) |
 | TongSIM | [arXiv:2512.20206](https://arxiv.org/abs/2512.20206) · [Project](https://tongsim-platform.github.io/tongsim/) |

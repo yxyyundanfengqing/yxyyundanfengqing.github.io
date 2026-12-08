@@ -47,6 +47,37 @@ const translations = {
 
 const publications = [
   {
+    "id": "kinematics-2612-08160",
+    "venue": "arXiv 2612.08160",
+    "year": "2026",
+    "status": {
+      "zh": "预印本",
+      "en": "Preprint"
+    },
+    "title": "Kinematics-Enhanced Global Human Motion Capture with a Moving Monocular Camera and Sparse Inertial Sensors",
+    "authors": "Xueyuan Yang, Jieya Xue, Chao Yao, Xiaojuan Ban",
+    "teaser": {
+      "src": "assets/teasers/kinematics-2612.08160.webp"
+    },
+    "summary": {
+      "zh": "融合移动单目视频与六枚可穿戴 IMU，联合估计人体三维姿态和世界坐标系下的运动轨迹。",
+      "en": "Moving monocular video and six wearable IMUs for joint 3D human pose estimation and global trajectory recovery."
+    },
+    "abstract": {
+      "zh": "该方法从移动单目相机和六枚可穿戴 IMU 的观测中恢复三维人体姿态与全局轨迹。运动学增强图网络利用人体骨架结构和传感器布局融合二维关键点与 IMU 朝向，并辅以稠密图像特征。轨迹分支利用相机角速度区分相机与人体运动，并施加足地接触约束。实验在 TotalCapture、3DPW 和 EMDB 上评估了姿态和轨迹精度。",
+      "en": "This work estimates 3D human poses and world-frame trajectories from a moving monocular camera and six body-worn IMUs. A kinematics-enhanced graph network uses skeletal structure and sensor placement to fuse 2D keypoints with IMU orientations, complemented by dense image features. The trajectory branch uses camera angular velocity to separate camera and subject motion and applies foot–ground contact constraints. Pose and trajectory accuracy are evaluated on TotalCapture, 3DPW, and EMDB."
+    },
+    "links": [
+      {
+        "label": {
+          "zh": "论文",
+          "en": "Paper"
+        },
+        "url": "https://arxiv.org/abs/2612.08160"
+      }
+    ]
+  },
+  {
     "id": "embodied-monitor",
     "venue": "arXiv 2611.37053",
     "year": "2026",
